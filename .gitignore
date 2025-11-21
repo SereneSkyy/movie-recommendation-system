@@ -1,0 +1,33 @@
+# Ignore dataset folders
+data/
+
+# Ignore common data file types
+*.csv
+
+# Ignore model artifacts
+*.h5
+*.pkl
+*.joblib
+*.pt
+*.pth
+
+# Ignore logs and outputs
+logs/
+*.log
+outputs/
+models/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment folders
+env/
+venv/
+*.env
+.env
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
